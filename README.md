@@ -2,6 +2,14 @@
 
 ##  Шаблон для автоматизации тестирования на python
 
+### Шаги:
+1. Склонировать проект 'git clone https://github.com/Satanyash/FinalTask.git'
+2. Установить все зависимости
+3. Добавить токен авторизации (инструкция представлена ниже)
+4. Запустить тесты 'pytest'
+5. Сформировать отчет 'allure generate allure-files -o allure-report'
+6. Открыть отчет 'allure open allure-report'
+
 ### Добавление токена авторизации:
 1. Перейти на 'https://www.chitai-gorod.ru/'
 2. Авторизоваться по номеру телефона
@@ -9,13 +17,6 @@
 4. Перейти в Cookie и ввести в фильтр "access-token"
 5. Нажать чекбокс "Show URL-decoded" и скопировать текст токена ниже
 6. Поместить текст токена в параметр 'token' файла 'test_data.json'
-
-### Шаги:
-1. Склонировать проект 'git clone https://github.com/Satanyash/FinalTask.git'
-2. Установить все зависимости
-3. Запустить тесты 'pytest'
-4. Сформировать отчет 'allure generate allure-files -o allure-report'
-5. Открыть отчет 'allure open allure-report'
 
 ### Стек:
 - pytest
