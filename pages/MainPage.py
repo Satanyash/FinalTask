@@ -13,7 +13,7 @@ class MainPage:
             ожидает ее загрузки при создании экземпляра класса
         """
         self.driver = _driver
-        self.driver.get(base_url: str)
+        self.driver.get(base_url)
         WebDriverWait(self.driver, 30).until(
             EC.title_is(("«Читай-город» – интернет-магазин книг"))
         )
