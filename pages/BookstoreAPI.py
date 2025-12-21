@@ -15,7 +15,7 @@ class Bookstore:
         return result
 
     @allure.step("Получение статус кода") 
-    def get_search_status_code(self, search) -> str:
+    def get_search_status_code(self, search: requests.Response) -> str:
         result = search.status_code
         return result
 

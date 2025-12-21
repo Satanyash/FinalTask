@@ -13,7 +13,7 @@ class MainPage:
             ожидает ее загрузки при создании экземпляра класса
         """
         self.driver = _driver
-        self.driver.get(base_url)
+        self.driver.get(base_url: str)
         WebDriverWait(self.driver, 30).until(
             EC.title_is(("«Читай-город» – интернет-магазин книг"))
         )
@@ -38,14 +38,14 @@ class MainPage:
         self.driver.find_element(By.CSS_SELECTOR, ".ui-input-phone__input").clear()
     
     @allure.step("Ввод номера телефона")
-    def input_phone_number(self, number):
+    def input_phone_number(self, number: str):
         """
             Эта функция вводит номер телефона в поле ввода
         """
         self.driver.find_element(By.CSS_SELECTOR, ".ui-input-phone__input").send_keys(number)
 
     @allure.step("Проверка отображения введенного номера")
-    def check_phone_number(self, number) -> bool:
+    def check_phone_number(self, number: str) -> bool:
         """
             Эта функция принимает на вход строку
             с номером телефона, проверяет соответствие
