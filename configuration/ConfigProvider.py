@@ -5,7 +5,7 @@ import configparser
     конфигурационного файла в оперативную память
 """
 global_config = configparser.ConfigParser()
-global_config.read('config.ini')
+global_config.read('test_config.ini')
 
 class ConfigProvider:
 

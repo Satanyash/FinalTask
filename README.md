@@ -27,8 +27,8 @@
 - ./test - тесты
 - ./pages - описание страниц
 - ./api - хэлперы для работы с API
-- ./db - хэлперы для работы с БД
 - test_config.ini - настрйки для тестов
+- test_data.json - тестовые данные
 
 ### Полезные ссылки:
 - [Шпаргалка по markdown](https://gist.github.com/OlgaMurzina/a094b7bfa6f15b25c683309885d68dbb)
